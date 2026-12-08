@@ -1,7 +1,7 @@
 # 📊 DATASUS - Tabela Unificada SIGTAP
 
 [![Sync Status](https://github.com/RenatoKR/SIGTAP/actions/workflows/sync-datasus.yml/badge.svg)](https://github.com/RenatoKR/SIGTAP/actions/workflows/sync-datasus.yml)
-[![Última Atualização](https://img.shields.io/badge/última%20atualização-2026--12--07-blue)](https://github.com/RenatoKR/SIGTAP/commits/main)
+[![Última Atualização](https://img.shields.io/badge/última%20atualização-2026--12--08-blue)](https://github.com/RenatoKR/SIGTAP/commits/main)
 
 Repositório automatizado com mirror dos arquivos da **Tabela Unificada do Sistema de Gerenciamento da Tabela de Procedimentos (SIGTAP)** do DATASUS.
 
@@ -11,12 +11,12 @@ Repositório automatizado com mirror dos arquivos da **Tabela Unificada do Siste
 
 | Arquivo | Período | Tamanho | Download |
 |---------|---------|---------|----------|
-| `TabelaUnificada_202611_v2611051737.zip` | Novembro/2026 | 2.1M | [⬇️ Download](https://github.com/RenatoKR/SIGTAP/raw/main/tabelas/TabelaUnificada_202611_v2611051737.zip) |
-| `TabelaUnificada_202610_v2610271043.zip` | Outubro/2026 | 2.1M | [⬇️ Download](https://github.com/RenatoKR/SIGTAP/raw/main/tabelas/TabelaUnificada_202610_v2610271043.zip) |
-| `TabelaUnificada_202609_v2610261311.zip` | Setembro/2026 | 2.1M | [⬇️ Download](https://github.com/RenatoKR/SIGTAP/raw/main/tabelas/TabelaUnificada_202609_v2610261311.zip) |
-| `TabelaUnificada_202608_v2610231712.zip` | Agosto/2026 | 2.1M | [⬇️ Download](https://github.com/RenatoKR/SIGTAP/raw/main/tabelas/TabelaUnificada_202608_v2610231712.zip) |
-| `TabelaUnificada_202607_v2610231237.zip` | Julho/2026 | 2.1M | [⬇️ Download](https://github.com/RenatoKR/SIGTAP/raw/main/tabelas/TabelaUnificada_202607_v2610231237.zip) |
-| `TabelaUnificada_202606_v2610231231.zip` | Junho/2026 | 2.1M | [⬇️ Download](https://github.com/RenatoKR/SIGTAP/raw/main/tabelas/TabelaUnificada_202606_v2610231231.zip) |
+| `TabelaUnificada_202611_v2612081052.zip` | Novembro/2026 | 2.1M | [⬇️ Download](https://github.com/RenatoKR/SIGTAP/raw/main/tabelas/TabelaUnificada_202611_v2612081052.zip) |
+| `TabelaUnificada_202610_v2612081051.zip` | Outubro/2026 | 2.1M | [⬇️ Download](https://github.com/RenatoKR/SIGTAP/raw/main/tabelas/TabelaUnificada_202610_v2612081051.zip) |
+| `TabelaUnificada_202609_v2612081050.zip` | Setembro/2026 | 2.1M | [⬇️ Download](https://github.com/RenatoKR/SIGTAP/raw/main/tabelas/TabelaUnificada_202609_v2612081050.zip) |
+| `TabelaUnificada_202608_v2612081048.zip` | Agosto/2026 | 2.1M | [⬇️ Download](https://github.com/RenatoKR/SIGTAP/raw/main/tabelas/TabelaUnificada_202608_v2612081048.zip) |
+| `TabelaUnificada_202607_v2612081047.zip` | Julho/2026 | 2.1M | [⬇️ Download](https://github.com/RenatoKR/SIGTAP/raw/main/tabelas/TabelaUnificada_202607_v2612081047.zip) |
+| `TabelaUnificada_202606_v2612081041.zip` | Junho/2026 | 2.1M | [⬇️ Download](https://github.com/RenatoKR/SIGTAP/raw/main/tabelas/TabelaUnificada_202606_v2612081041.zip) |
 
 ## 📄 Notas Técnicas
 
@@ -85,6 +85,6 @@ Este repositório apenas facilita o acesso aos arquivos oficiais.
 
 <div align="center">
 
-**🤖 Atualizado automaticamente** | Última execução: 2026-12-07 18:23:20 BRT
+**🤖 Atualizado automaticamente** | Última execução: 2026-12-08 16:59:20 BRT
 
 </div>
