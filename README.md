@@ -1,7 +1,7 @@
 # 📊 DATASUS - Tabela Unificada SIGTAP
 
 [![Sync Status](https://github.com/RenatoKR/SIGTAP/actions/workflows/sync-datasus.yml/badge.svg)](https://github.com/RenatoKR/SIGTAP/actions/workflows/sync-datasus.yml)
-[![Última Atualização](https://img.shields.io/badge/última%20atualização-2026--12--27-blue)](https://github.com/RenatoKR/SIGTAP/commits/main)
+[![Última Atualização](https://img.shields.io/badge/última%20atualização-2026--12--28-blue)](https://github.com/RenatoKR/SIGTAP/commits/main)
 
 Repositório automatizado com mirror dos arquivos da **Tabela Unificada do Sistema de Gerenciamento da Tabela de Procedimentos (SIGTAP)** do DATASUS.
 
@@ -20,17 +20,17 @@ Repositório automatizado com mirror dos arquivos da **Tabela Unificada do Siste
 
 ## 📄 Notas Técnicas
 
-> **Total:** 227 documentos
+> **Total:** 228 documentos
 
 Todas as notas técnicas disponíveis estão na pasta [`notastecnicas/`](./notastecnicas/)
 
 ### Últimas Notas
 
+- [`nota_tecnica_cgsi_sigtap_2026_12.pdf`](https://github.com/RenatoKR/SIGTAP/blob/main/notastecnicas/nota_tecnica_cgsi_sigtap_2026_12.pdf)
 - [`nota_tecnica_cgsi_sigtap_2026_11.pdf`](https://github.com/RenatoKR/SIGTAP/blob/main/notastecnicas/nota_tecnica_cgsi_sigtap_2026_11.pdf)
 - [`nota_tecnica_cgsi_sigtap_2026_10.pdf`](https://github.com/RenatoKR/SIGTAP/blob/main/notastecnicas/nota_tecnica_cgsi_sigtap_2026_10.pdf)
 - [`nota_tecnica_cgsi_sigtap_2026_09.pdf`](https://github.com/RenatoKR/SIGTAP/blob/main/notastecnicas/nota_tecnica_cgsi_sigtap_2026_09.pdf)
 - [`nota_tecnica_cgsi_sigtap_2026_08.pdf`](https://github.com/RenatoKR/SIGTAP/blob/main/notastecnicas/nota_tecnica_cgsi_sigtap_2026_08.pdf)
-- [`nota_tecnica_cgsi_sigtap_2026_07.pdf`](https://github.com/RenatoKR/SIGTAP/blob/main/notastecnicas/nota_tecnica_cgsi_sigtap_2026_07.pdf)
 
 ## 📖 Sobre o SIGTAP
 
@@ -85,6 +85,6 @@ Este repositório apenas facilita o acesso aos arquivos oficiais.
 
 <div align="center">
 
-**🤖 Atualizado automaticamente** | Última execução: 2026-12-27 11:59:56 BRT
+**🤖 Atualizado automaticamente** | Última execução: 2026-12-28 15:25:59 BRT
 
 </div>
